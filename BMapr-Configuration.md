@@ -1,7 +1,7 @@
 ## wms_onlineresource / wfs_onlineresource
 
-<sub>Version 0.9.21 and later</sup>
-
+<sub>Version 0.9.21 and later</sup>  
+<sup>Code: [HostService.cs](https://github.com/bad-ch/BMapr-public/blob/master/BMapr.GDAL.WebApi/Services/HostService.cs)</sup>  
 
 `wms_onlineresource` or `wfs_onlineresource` is set in the map’s web object metadata and specifies the URL that should be used to access your server. This is required for the GetCapabilities output. See also [Setup a Mapfile For Your WMS](https://mapserver.org/ogc/wms_server.html#setup-a-mapfile-for-your-wms)
 
