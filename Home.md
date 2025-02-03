@@ -1,3 +1,5 @@
 Welcome to the BMapr wiki
 
-Find examples and configuration options
+We currently have documentation on the following topics:
+
+* [[BMapr Configuration]]
