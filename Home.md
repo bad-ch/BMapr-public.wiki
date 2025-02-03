@@ -1,1 +1,3 @@
-Welcome to the BMapr-public wiki!
+Welcome to the BMapr wiki
+
+Find examples and configuration options
